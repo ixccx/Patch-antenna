@@ -1,6 +1,6 @@
 # Microstrip Patch Antenna Design & Optimization at 1.2 GHz
 
-**King Abdulaziz University | EE424 | 2024**
+**King Abdulaziz University | EE424 | 2025**
 
 ## Overview
 Designed and simulated a microstrip patch antenna fed by a 50-ohm transmission line operating at 1.2 GHz. The project involved a step-by-step optimization process, starting from a basic patch to implementing an **Inset-fed matching technique** to resolve initial impedance mismatching issues.
